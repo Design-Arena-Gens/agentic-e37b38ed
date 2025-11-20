@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light" />
+    <title>Instagram Carousel Slide ? Abstract Grid</title>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="page">
+      <section class="frame" aria-label="Instagram slide artboard">
+        <div class="grid" aria-hidden="true">
+          <!-- Top meta row: abstract header bars -->
+          <div class="bar s" style="grid-column: 2 / span 2; grid-row: 2"></div>
+          <div class="bar m" style="grid-column: 4 / span 3; grid-row: 2"></div>
+          <div class="bar s accent" style="grid-column: 8 / span 1; grid-row: 2"></div>
+          <div class="circle sm" style="grid-column: 10 / span 1; grid-row: 2"></div>
+
+          <!-- Divider -->
+          <div class="divider" style="grid-column: 2 / span 10; grid-row: 3"></div>
+
+          <!-- Abstract headline cluster -->
+          <div class="bar xl" style="grid-column: 2 / span 9; grid-row: 5"></div>
+          <div class="bar l accent soft" style="grid-column: 2 / span 6; grid-row: 6"></div>
+          <div class="bar m" style="grid-column: 9 / span 3; grid-row: 6"></div>
+
+          <!-- Paragraph block 1 (abstract lines) -->
+          <div class="bar m" style="grid-column: 2 / span 8; grid-row: 8"></div>
+          <div class="bar m" style="grid-column: 2 / span 9; grid-row: 9"></div>
+          <div class="bar m accent-ghost" style="grid-column: 2 / span 7; grid-row: 10"></div>
+          <div class="bar s" style="grid-column: 2 / span 6; grid-row: 11"></div>
+
+          <!-- Thin divider between sections -->
+          <div class="divider" style="grid-column: 2 / span 10; grid-row: 12"></div>
+
+          <!-- Paragraph block 2 (abstract lines) -->
+          <div class="bar m" style="grid-column: 2 / span 9; grid-row: 14"></div>
+          <div class="bar m" style="grid-column: 2 / span 8; grid-row: 15"></div>
+          <div class="bar m" style="grid-column: 2 / span 7; grid-row: 16"></div>
+          <div class="bar s accent-ghost" style="grid-column: 2 / span 4; grid-row: 17"></div>
+
+          <!-- Side abstract geometry -->
+          <div class="chip" style="grid-column: 11 / span 2; grid-row: 6"></div>
+          <div class="circle lg shadow-weak" style="grid-column: 11 / span 2; grid-row: 9 / span 4"></div>
+
+          <!-- Bottom CTA-like bars (abstract, no text) -->
+          <div class="bar l" style="grid-column: 2 / span 7; grid-row: 19"></div>
+          <div class="bar s accent" style="grid-column: 9 / span 3; grid-row: 19"></div>
+        </div>
+
+        <!-- Brand corner label -->
+        <div class="corner-label">YOI ME</div>
+
+        <!-- Subtle grid overlay (for precision, aesthetic only) -->
+        <div class="grid-overlay" aria-hidden="true"></div>
+      </section>
+
+      <!-- Minimal carousel background hints (not interactive) -->
+      <div class="page-note" aria-hidden="true">1 / 1</div>
+    </main>
+  </body>
+</html>
